@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "986196595897",
+    "project_id": "scannerapp-bea55",
+    "storage_bucket": "scannerapp-bea55.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:986196595897:android:bcdf3ff1a5c3cd3aa17768",
+        "android_client_info": {
+          "package_name": "com.example.scannerapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "986196595897-keqlavbpes2i9uu5dun1hrb5p9o75vh3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.scannerapp",
+            "certificate_hash": "806e11434c0ef41dc5f4840bb208fa70631d5907"
+          }
+        },
+        {
+          "client_id": "986196595897-93tdkf5cue3i9i0ml490j70q9f60v3cc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBhYGU9-LRQDlLABt-snSo2dZLx-dqzwWk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "986196595897-93tdkf5cue3i9i0ml490j70q9f60v3cc.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
